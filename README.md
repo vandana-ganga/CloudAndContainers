@@ -1,5 +1,9 @@
 # Microservices-Task
 
+> **The containerized solution is in [`Microservices/`](Microservices/).** Each service has a Dockerfile, [`docker-compose.yml`](Microservices/docker-compose.yml) sets up all four services, and [`Microservices/README.md`](Microservices/README.md) covers setup, testing, troubleshooting and screenshots.
+>
+> Quick start: `cd Microservices && docker-compose up --build`
+
 ## Overview
 This document provides details on testing various services after running the `docker-compose` file. These services include User, Product, Order, and Gateway Services. Each service has its own endpoints for testing purposes.
 
